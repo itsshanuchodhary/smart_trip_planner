@@ -2,9 +2,6 @@
 
 > **Product Requirements Document · Consumer Product · Travel · Personalization**
 
-**Status:** Draft  
-**Author:** Sabavat Manoj  
-**Document Type:** Product Requirements Document
 
 ---
 
