@@ -1133,6 +1133,4 @@ The MVP should prove that Smart Trip Planner reduces planning effort while incre
 
 ---
 
-## Research / Design Note
-
-This PRD is a **portfolio product proposal**. Personas, requirements, metrics, experiments, architecture decisions, and prioritization are proposed assumptions for demonstrating PM thinking; they are not claims about any company's internal product, proprietary data, or roadmap.
+ 
